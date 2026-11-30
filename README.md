@@ -1,6 +1,6 @@
 # Burden vs. Research: Does Medical AI Research Follow Disease Burden?
 
-![Dashboard preview](docs/dashboard_preview.png)
+![Dashboard preview](ashboard_preview.PNG)
 
 **[View the interactive dashboard on Tableau Public](PUT_LINK_HERE)**
 
