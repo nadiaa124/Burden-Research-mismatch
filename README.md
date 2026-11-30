@@ -40,6 +40,7 @@ Do the diseases that cost people the most healthy life years receive a proportio
 - Shares are relative to the 30 selected diseases, not global totals.
 - A gap is not necessarily neglect: diseases differ in how suitable they are for AI.
 - GBD values are model-based estimates.
+- The research is limited with the availability of data, so it's not updated to 2026.
 
 
 ## Attribution
