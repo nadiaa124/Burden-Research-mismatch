@@ -1,0 +1,271 @@
+disease,year,papers
+Alzheimer's disease and other dementias,2015,94
+Alzheimer's disease and other dementias,2016,116
+Alzheimer's disease and other dementias,2017,143
+Alzheimer's disease and other dementias,2018,187
+Alzheimer's disease and other dementias,2019,262
+Alzheimer's disease and other dementias,2020,333
+Alzheimer's disease and other dementias,2021,385
+Alzheimer's disease and other dementias,2022,502
+Alzheimer's disease and other dementias,2023,529
+Age-related and other hearing loss,2015,8
+Age-related and other hearing loss,2016,8
+Age-related and other hearing loss,2017,10
+Age-related and other hearing loss,2018,17
+Age-related and other hearing loss,2019,16
+Age-related and other hearing loss,2020,16
+Age-related and other hearing loss,2021,28
+Age-related and other hearing loss,2022,21
+Age-related and other hearing loss,2023,36
+Anxiety disorders,2015,12
+Anxiety disorders,2016,9
+Anxiety disorders,2017,12
+Anxiety disorders,2018,19
+Anxiety disorders,2019,26
+Anxiety disorders,2020,44
+Anxiety disorders,2021,50
+Anxiety disorders,2022,48
+Anxiety disorders,2023,62
+Chronic kidney disease,2015,13
+Chronic kidney disease,2016,11
+Chronic kidney disease,2017,9
+Chronic kidney disease,2018,16
+Chronic kidney disease,2019,31
+Chronic kidney disease,2020,45
+Chronic kidney disease,2021,80
+Chronic kidney disease,2022,74
+Chronic kidney disease,2023,104
+Chronic obstructive pulmonary disease,2015,13
+Chronic obstructive pulmonary disease,2016,10
+Chronic obstructive pulmonary disease,2017,23
+Chronic obstructive pulmonary disease,2018,23
+Chronic obstructive pulmonary disease,2019,46
+Chronic obstructive pulmonary disease,2020,64
+Chronic obstructive pulmonary disease,2021,59
+Chronic obstructive pulmonary disease,2022,71
+Chronic obstructive pulmonary disease,2023,93
+Cirrhosis and other chronic liver diseases,2015,63
+Cirrhosis and other chronic liver diseases,2016,78
+Cirrhosis and other chronic liver diseases,2017,109
+Cirrhosis and other chronic liver diseases,2018,126
+Cirrhosis and other chronic liver diseases,2019,205
+Cirrhosis and other chronic liver diseases,2020,316
+Cirrhosis and other chronic liver diseases,2021,411
+Cirrhosis and other chronic liver diseases,2022,479
+Cirrhosis and other chronic liver diseases,2023,620
+Colon and rectum cancer,2015,35
+Colon and rectum cancer,2016,37
+Colon and rectum cancer,2017,26
+Colon and rectum cancer,2018,29
+Colon and rectum cancer,2019,55
+Colon and rectum cancer,2020,110
+Colon and rectum cancer,2021,131
+Colon and rectum cancer,2022,171
+Colon and rectum cancer,2023,244
+Congenital birth defects,2015,41
+Congenital birth defects,2016,45
+Congenital birth defects,2017,43
+Congenital birth defects,2018,80
+Congenital birth defects,2019,92
+Congenital birth defects,2020,122
+Congenital birth defects,2021,178
+Congenital birth defects,2022,209
+Congenital birth defects,2023,229
+Depressive disorders,2015,24
+Depressive disorders,2016,30
+Depressive disorders,2017,35
+Depressive disorders,2018,54
+Depressive disorders,2019,92
+Depressive disorders,2020,113
+Depressive disorders,2021,125
+Depressive disorders,2022,130
+Depressive disorders,2023,159
+Diabetes mellitus,2015,84
+Diabetes mellitus,2016,79
+Diabetes mellitus,2017,117
+Diabetes mellitus,2018,188
+Diabetes mellitus,2019,240
+Diabetes mellitus,2020,416
+Diabetes mellitus,2021,475
+Diabetes mellitus,2022,569
+Diabetes mellitus,2023,571
+Diarrheal diseases,2015,0
+Diarrheal diseases,2016,0
+Diarrheal diseases,2017,2
+Diarrheal diseases,2018,2
+Diarrheal diseases,2019,1
+Diarrheal diseases,2020,0
+Diarrheal diseases,2021,0
+Diarrheal diseases,2022,0
+Diarrheal diseases,2023,1
+Dietary iron deficiency,2015,2
+Dietary iron deficiency,2016,5
+Dietary iron deficiency,2017,2
+Dietary iron deficiency,2018,2
+Dietary iron deficiency,2019,4
+Dietary iron deficiency,2020,3
+Dietary iron deficiency,2021,4
+Dietary iron deficiency,2022,5
+Dietary iron deficiency,2023,4
+Falls,2015,15
+Falls,2016,27
+Falls,2017,27
+Falls,2018,25
+Falls,2019,46
+Falls,2020,52
+Falls,2021,48
+Falls,2022,31
+Falls,2023,31
+Gynecological diseases,2015,89
+Gynecological diseases,2016,62
+Gynecological diseases,2017,50
+Gynecological diseases,2018,82
+Gynecological diseases,2019,118
+Gynecological diseases,2020,182
+Gynecological diseases,2021,240
+Gynecological diseases,2022,259
+Gynecological diseases,2023,323
+Headache disorders,2015,2
+Headache disorders,2016,3
+Headache disorders,2017,5
+Headache disorders,2018,4
+Headache disorders,2019,5
+Headache disorders,2020,10
+Headache disorders,2021,8
+Headache disorders,2022,18
+Headache disorders,2023,20
+HIV/AIDS,2015,8
+HIV/AIDS,2016,14
+HIV/AIDS,2017,11
+HIV/AIDS,2018,19
+HIV/AIDS,2019,22
+HIV/AIDS,2020,20
+HIV/AIDS,2021,24
+HIV/AIDS,2022,22
+HIV/AIDS,2023,18
+Hypertensive heart disease,2015,16
+Hypertensive heart disease,2016,16
+Hypertensive heart disease,2017,23
+Hypertensive heart disease,2018,30
+Hypertensive heart disease,2019,54
+Hypertensive heart disease,2020,83
+Hypertensive heart disease,2021,98
+Hypertensive heart disease,2022,119
+Hypertensive heart disease,2023,153
+Interpersonal violence,2015,7
+Interpersonal violence,2016,6
+Interpersonal violence,2017,10
+Interpersonal violence,2018,15
+Interpersonal violence,2019,27
+Interpersonal violence,2020,40
+Interpersonal violence,2021,35
+Interpersonal violence,2022,38
+Interpersonal violence,2023,50
+Low back pain,2015,1
+Low back pain,2016,2
+Low back pain,2017,5
+Low back pain,2018,5
+Low back pain,2019,4
+Low back pain,2020,13
+Low back pain,2021,21
+Low back pain,2022,26
+Low back pain,2023,32
+Lower respiratory infections,2015,5
+Lower respiratory infections,2016,12
+Lower respiratory infections,2017,14
+Lower respiratory infections,2018,9
+Lower respiratory infections,2019,22
+Lower respiratory infections,2020,739
+Lower respiratory infections,2021,1741
+Lower respiratory infections,2022,1785
+Lower respiratory infections,2023,1350
+Malaria,2015,10
+Malaria,2016,4
+Malaria,2017,15
+Malaria,2018,23
+Malaria,2019,21
+Malaria,2020,38
+Malaria,2021,45
+Malaria,2022,39
+Malaria,2023,32
+musculoskeletal disorders,2015,87
+musculoskeletal disorders,2016,91
+musculoskeletal disorders,2017,136
+musculoskeletal disorders,2018,182
+musculoskeletal disorders,2019,325
+musculoskeletal disorders,2020,419
+musculoskeletal disorders,2021,531
+musculoskeletal disorders,2022,668
+musculoskeletal disorders,2023,784
+Road injuries,2015,8
+Road injuries,2016,14
+Road injuries,2017,23
+Road injuries,2018,32
+Road injuries,2019,50
+Road injuries,2020,75
+Road injuries,2021,112
+Road injuries,2022,121
+Road injuries,2023,98
+Self-harm,2015,3
+Self-harm,2016,13
+Self-harm,2017,12
+Self-harm,2018,28
+Self-harm,2019,53
+Self-harm,2020,72
+Self-harm,2021,89
+Self-harm,2022,80
+Self-harm,2023,98
+Stroke,2015,64
+Stroke,2016,81
+Stroke,2017,124
+Stroke,2018,122
+Stroke,2019,198
+Stroke,2020,292
+Stroke,2021,358
+Stroke,2022,420
+Stroke,2023,419
+"Tracheal, bronchus, and lung cancer",2015,85
+"Tracheal, bronchus, and lung cancer",2016,69
+"Tracheal, bronchus, and lung cancer",2017,112
+"Tracheal, bronchus, and lung cancer",2018,187
+"Tracheal, bronchus, and lung cancer",2019,296
+"Tracheal, bronchus, and lung cancer",2020,406
+"Tracheal, bronchus, and lung cancer",2021,449
+"Tracheal, bronchus, and lung cancer",2022,563
+"Tracheal, bronchus, and lung cancer",2023,669
+Tuberculosis,2015,16
+Tuberculosis,2016,24
+Tuberculosis,2017,20
+Tuberculosis,2018,34
+Tuberculosis,2019,49
+Tuberculosis,2020,53
+Tuberculosis,2021,90
+Tuberculosis,2022,89
+Tuberculosis,2023,71
+COVID-19,2015,0
+COVID-19,2016,0
+COVID-19,2017,0
+COVID-19,2018,0
+COVID-19,2019,0
+COVID-19,2020,726
+COVID-19,2021,1745
+COVID-19,2022,1769
+COVID-19,2023,1287
+Ischemic heart disease,2015,51
+Ischemic heart disease,2016,46
+Ischemic heart disease,2017,71
+Ischemic heart disease,2018,108
+Ischemic heart disease,2019,193
+Ischemic heart disease,2020,267
+Ischemic heart disease,2021,270
+Ischemic heart disease,2022,342
+Ischemic heart disease,2023,382
+Neonatal disorders,2015,90
+Neonatal disorders,2016,88
+Neonatal disorders,2017,92
+Neonatal disorders,2018,164
+Neonatal disorders,2019,214
+Neonatal disorders,2020,318
+Neonatal disorders,2021,391
+Neonatal disorders,2022,428
+Neonatal disorders,2023,487
